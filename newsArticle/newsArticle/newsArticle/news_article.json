@@ -1,0 +1,28 @@
+{
+  "articles": [
+    {
+      "title": "Urban Mobility Update",
+      "description": "Cities are expanding low-emission zones and multimodal transit corridors.",
+      "key_points": [
+        "Dedicated bus lanes reduce peak commute delays",
+        "Shared bike networks connect outer districts to rail hubs"
+      ],
+      "impact": [
+        "Lower transport emissions",
+        "More predictable travel times"
+      ]
+    },
+    {
+      "title": "Open-Source Tooling in QA",
+      "description": "Teams increasingly pair API contract checks with browser automation.",
+      "key_points": [
+        "Validate JSON schemas on every response",
+        "Isolate flaky UI selectors in reusable helpers"
+      ],
+      "impact": [
+        "Faster regression feedback",
+        "Fewer post-release defects"
+      ]
+    }
+  ]
+}
