@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Report by Coordinates</title>
+</head>
+<body>
+  <h1>Weather Report by Coordinates</h1>
+
+  <form id="coordsWeatherForm">
+    <label for="lat">Latitude:</label>
+    <input type="number" step="any" min="-90" max="90" id="lat" name="lat" placeholder="e.g. 50.9077" required>
+
+    <label for="lon">Longitude:</label>
+    <input type="number" step="any" min="-180" max="180" id="lon" name="lon" placeholder="e.g. 34.7981" required>
+
+    <button type="submit">Get Weather</button>
+  </form>
+
+  <div id="weatherInfo"></div>
+  <script src="./weather_coords.js"></script>
+</body>
+</html>
